@@ -1,0 +1,34 @@
+{
+  "settings": [],
+  "dependencies": {
+    "libraries": []
+  },
+  "createsArtifacts": true,
+  "license": {
+    "key": "MIT"
+  },
+  "language": "python",
+  "keywords": [
+    "sea turtle",
+    "telemetry",
+    "movement statistics",
+    "step length",
+    "turning angle",
+    "speed",
+    "conservation",
+    "Quintana Roo"
+  ],
+  "people": [
+    {
+      "firstName": "Alexander Toshiro",
+      "middleInitials": "",
+      "lastName": "Bataz López",
+      "email": "alexbatazl35@gmail.com",
+      "roles": ["author", "creator"],
+      "comment": "UPIEM-IPN | Conservation Technology | Wildlife Telemetry | IoT Sensor Networks",
+      "orcid": ""
+    }
+  ],
+  "funding": [],
+  "references": []
+}
